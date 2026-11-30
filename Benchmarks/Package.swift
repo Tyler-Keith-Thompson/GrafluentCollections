@@ -12,7 +12,7 @@ let package = Package(
         // Named, so the identity does not depend on the checkout directory's name.
         .package(name: "GrafluentCollections", path: ".."),
         .package(url: "https://github.com/ordo-one/benchmark", from: "1.27.0"),
-        .package(url: "https://github.com/Tyler-Keith-Thompson/Grafluent", from: "0.0.64"),
+        .package(url: "https://github.com/Tyler-Keith-Thompson/Grafluent", .upToNextMinor(from: "0.0.64")),
         .package(url: "https://github.com/apple/swift-collections", from: "1.1.0"),
     ],
     targets: [
